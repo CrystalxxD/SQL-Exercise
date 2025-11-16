@@ -8,7 +8,7 @@
 ---                   subject TEXT NOT NULL,
 ---                   mark INTEGER);
 
----INSERT INTO Students(firstname, lastname, dob)
+--- INSERT INTO Students(firstname, lastname, dob)
 ---             VALUES('Lachlan', 'Snake', '26/09/2007');
 
 ---INSERT INTO Students(firstname, lastname, dob)VALUES
@@ -60,7 +60,7 @@
 
 ---    UPDATE Students
 ---        SET firstname = 'Nick'
----        WHERE id = 12;
+---        WHERE id = 2;
 
 ---    UPDATE Marks
 ---        Set subject = 'Maths Advanced'
@@ -68,22 +68,21 @@
 
 ---    UPDATE Students
 ---        SET lastname = 'Simpson'
----        WHERE id = 19;
+---        WHERE id = 8;
 
 ---    UPDATE Marks
----        Set subject = 'English Advanced'
+---        Set subject = 'English Standard'
 ---        WHERE subject = 'English';
 
 ---    UPDATE Marks
 ---        Set mark = 150
 ---        WHERE subject = 'Science';
 
----DELETE FROM Students
----    WHERE id = 12;
+--- DELETE FROM Students
+---    WHERE id = 2;
 
 ---INSERT INTO Students(firstname, lastname, dob)
 ---        VALUES('Bobby', 'Bob', '3/1/2008');
-
 ---DELETE FROM Marks
 ---    WHERE mark < 25;
 
